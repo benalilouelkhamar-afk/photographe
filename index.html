@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Hatim Photographe — Shooting photo à Casablanca</title>
-<meta name="description" content="Hatim, photographe à Casablanca. Portraits, duos, couples et shootings pour marques autour de la Mosquée Hassan II, de jour comme de nuit. Réservation sur WhatsApp.">
-<meta name="theme-color" content="#0f0d0a">
+<title>Hatim — le photographe de l’esplanade Hassan II · Casablanca</title>
+<meta name="description" content="Hatim, photographe à Casablanca. Votre photo à la Mosquée Hassan II, comme une carte postale : portraits, duos, couples, visiteurs et marques. Réservation sur WhatsApp.">
+<meta name="theme-color" content="#f4efe4">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -13,344 +13,303 @@
 
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_MA">
-<meta property="og:title" content="Hatim Photographe — Casablanca">
-<meta property="og:description" content="Portraits & shootings à la Mosquée Hassan II, de jour comme de nuit. Réservez sur WhatsApp.">
+<meta property="og:title" content="Hatim — le photographe de l’esplanade Hassan II">
+<meta property="og:description" content="Votre photo à Hassan II, comme une carte postale. Portraits, duos, couples, visiteurs. Réservez sur WhatsApp.">
 <meta property="og:image" content="og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 
-<link rel="preload" href="fonts/InstrumentSerif-normal-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/HankenGrotesk-normal-300_700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/BricolageGrotesque-latin-300_800.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="khatam" viewBox="0 0 100 100"><path d="M50 2 61 28 89 18 79 46 98 50 79 54 89 82 61 72 50 98 39 72 11 82 21 54 2 50 21 46 11 18 39 28Z"/></symbol>
+    <symbol id="minaret" viewBox="0 0 60 140"><path d="M22 6h16v6h-3v6h5v10h4v104H16V28h4V18h5v-6h-3z"/><path fill="var(--paper)" d="M27 44h6v14h-6zM27 70h6v14h-6zM24 100h12v32H24z"/></symbol>
+  </defs>
+</svg>
 
-<a class="skip" href="#travail">Aller au portfolio</a>
+<a class="skip" href="#fil">Aller aux photos</a>
+<div class="airmail" aria-hidden="true"></div>
 
 <!-- ============ HEADER ============ -->
 <header class="top" id="top">
-  <a class="brand" href="#top" aria-label="Hatim Photographe, accueil">
-    <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M20 4.5 L23.6 15 L20 13.4 L16.4 15Z M35.5 20 L25 23.6 L26.6 20 L25 16.4Z M20 35.5 L16.4 25 L20 26.6 L23.6 25Z M4.5 20 L15 16.4 L13.4 20 L15 23.6Z" fill="currentColor"/><circle cx="20" cy="20" r="3.2" fill="currentColor"/></svg>
-    <span class="brand__txt"><b>Hatim</b><i>photographe · casa</i></span>
+  <a class="logo" href="#top" aria-label="Hatim, photographe — accueil">
+    <span class="logo__stamp" aria-hidden="true"><svg><use href="#minaret"/></svg></span>
+    <span class="logo__txt"><b>Hatim</b><small>photographe · Hassan II</small></span>
   </a>
   <nav class="nav" id="nav" aria-label="Navigation principale">
-    <a href="#travail">Portfolio</a>
-    <a href="#hatim">Hatim</a>
-    <a href="#formules">Formules</a>
-    <a href="#lumiere">Golden hour</a>
-    <a href="#deroule">Déroulé</a>
-    <a href="#reserver" class="nav__cta">Réserver</a>
+    <a href="#fil">Ses photos</a>
+    <a href="#hatim">Qui est Hatim</a>
+    <a href="#tirages">Séances</a>
+    <a href="#heures">Les heures</a>
+    <a href="#carte" class="nav__cta">Réserver</a>
   </nav>
   <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
 </header>
 
 <main>
 
-<!-- ============ HERO ============ -->
+<!-- ============ HERO : la carte postale ============ -->
 <section class="hero">
-  <div class="hero__copy">
-    <p class="kicker mono"><span class="dot"></span> Casablanca · 33°36′N 7°38′W</p>
-    <h1 class="hero__title">
-      <span class="line"><span>Votre portrait,</span></span>
-      <span class="line"><span><em>éclairé</em> par</span></span>
-      <span class="line"><span>Hassan II.</span></span>
-    </h1>
-    <p class="hero__lead">Hatim photographie les gens de Casa là où la ville est la plus belle&nbsp;: l’esplanade de la Mosquée Hassan II, au soleil comme sous les projecteurs dorés de la nuit. Portraits, duos, couples et contenus pour marques.</p>
-    <div class="hero__actions">
-      <a class="btn btn--sun" href="#reserver">Réserver une séance</a>
-      <a class="btn btn--ghost" href="#travail">Voir les photos <span aria-hidden="true">↓</span></a>
+  <div class="postcard">
+    <div class="postcard__left">
+      <p class="label mono">Carte postale · Casablanca</p>
+      <h1 class="hero__title">
+        Votre photo<br>à <span class="hl">Hassan&nbsp;II</span>,<br>signée <span class="hand">Hatim.</span>
+      </h1>
+      <p class="hero__lead">Les gens viennent à l’esplanade pour la voir. Hatim, lui, y vient tous les jours pour vous photographier devant. Au téléobjectif, le minaret paraît immense derrière vous, le zellige devient un décor, et la nuit la façade s’allume en or.</p>
+      <div class="hero__actions">
+        <a class="btn btn--blue" href="#carte">Réserver ma séance</a>
+        <a class="btn btn--line" href="https://wa.me/212775936855" target="_blank" rel="noopener">WhatsApp direct</a>
+      </div>
     </div>
-    <dl class="hero__facts">
-      <div><dt class="mono">Communauté</dt><dd>11,5 k</dd></div>
-      <div><dt class="mono">Spot signature</dt><dd>Hassan II</dd></div>
-      <div><dt class="mono">Réponse</dt><dd>WhatsApp</dd></div>
-    </dl>
+    <div class="postcard__right">
+      <div class="stamp" aria-hidden="true">
+        <svg class="stamp__art"><use href="#minaret"/></svg>
+        <span class="stamp__val">24</span>
+        <span class="stamp__ar" lang="ar">المغرب</span>
+      </div>
+      <div class="postmark" aria-hidden="true">
+        <svg viewBox="0 0 120 120"><defs><path id="pmc" d="M60 60m-44 0a44 44 0 1 1 88 0a44 44 0 1 1-88 0"/></defs><circle cx="60" cy="60" r="56" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="60" cy="60" r="34" fill="none" stroke="currentColor" stroke-width="1.5"/><text font-size="10" letter-spacing="1.6" fill="currentColor" font-family="DM Mono"><textPath href="#pmc">CASABLANCA · ESPLANADE · HASSAN II ·</textPath></text><text x="60" y="58" text-anchor="middle" font-size="12" fill="currentColor" font-family="DM Mono" id="pmDate">— — —</text><text x="60" y="74" text-anchor="middle" font-size="10" fill="currentColor" font-family="DM Mono" id="pmYear">2026</text></svg>
+        <span class="postmark__wave"></span>
+      </div>
+      <ul class="address">
+        <li><span class="mono">À</span><span class="hand">vous, devant le minaret</span></li>
+        <li><span class="mono">De</span><span class="hand">Hatim ✦ 07 75 93 68 55</span></li>
+        <li><span class="mono">Où</span><span class="hand">Esplanade Hassan II, Casa</span></li>
+      </ul>
+    </div>
   </div>
 
-  <div class="hero__visual">
-    <figure class="vf" data-tilt>
-      <img src="img/nuit-facade.jpg" alt="Portrait de nuit devant la façade illuminée de la Mosquée Hassan II" width="1000" height="1328" fetchpriority="high">
-      <span class="vf__c vf__c--tl"></span><span class="vf__c vf__c--tr"></span><span class="vf__c vf__c--bl"></span><span class="vf__c vf__c--br"></span>
-      <span class="vf__focus" aria-hidden="true"></span>
-      <figcaption class="vf__bar mono">
-        <span>f/2.8</span><span>1/160</span><span>ISO 1600</span><span class="vf__rec">● 85mm</span>
-      </figcaption>
-    </figure>
-    <figure class="hero__inset">
-      <img src="img/jour-minaret-s.jpg" alt="Portrait de jour devant le minaret de Hassan II" width="600" height="800">
-    </figure>
-    <div class="clock mono" id="clock" aria-live="polite">
-      <span class="clock__lbl">Casa, maintenant</span>
-      <span class="clock__time" id="clockTime">--:--</span>
-      <span class="clock__next" id="clockNext">Prochaine golden hour…</span>
-    </div>
+  <div class="stack" id="stack" aria-label="Trois photos de Hatim">
+    <figure class="pola pola--1"><img src="img/jour-zellige-s.jpg" alt="Portrait souriant devant une rosace de zellige" width="600" height="800"><figcaption class="hand">le zellige, 10h ☀</figcaption></figure>
+    <figure class="pola pola--2"><img src="img/nuit-facade-s.jpg" alt="Portrait de nuit devant la façade dorée" width="600" height="800"><figcaption class="hand">la façade en or, 21h</figcaption></figure>
+    <figure class="pola pola--3"><img src="img/jour-minaret-s.jpg" alt="Portrait de jour devant le minaret" width="600" height="800"><figcaption class="hand">le minaret, ciel bleu</figcaption></figure>
   </div>
 </section>
 
-<!-- ============ STRIP ============ -->
-<div class="strip" aria-hidden="true">
-  <div class="strip__track mono">
-    <span>Portraits</span><i>✦</i><span>Duos &amp; amis</span><i>✦</i><span>Couples</span><i>✦</i><span>Marques &amp; boutiques</span><i>✦</i><span>Barbershops</span><i>✦</i><span>Touristes</span><i>✦</i><span>Jour &amp; nuit</span><i>✦</i>
-    <span>Portraits</span><i>✦</i><span>Duos &amp; amis</span><i>✦</i><span>Couples</span><i>✦</i><span>Marques &amp; boutiques</span><i>✦</i><span>Barbershops</span><i>✦</i><span>Touristes</span><i>✦</i><span>Jour &amp; nuit</span><i>✦</i>
+<!-- ============ BANDE ZELLIGE ============ -->
+<div class="zband" aria-hidden="true">
+  <div class="zband__track">
+    <span lang="ar">صورة</span><svg><use href="#khatam"/></svg><span>Portraits</span><svg><use href="#khatam"/></svg><span>Duos</span><svg><use href="#khatam"/></svg><span>Couples</span><svg><use href="#khatam"/></svg><span>Visiteurs</span><svg><use href="#khatam"/></svg><span>Boutiques</span><svg><use href="#khatam"/></svg><span lang="ar">الدار البيضاء</span><svg><use href="#khatam"/></svg>
+    <span lang="ar">صورة</span><svg><use href="#khatam"/></svg><span>Portraits</span><svg><use href="#khatam"/></svg><span>Duos</span><svg><use href="#khatam"/></svg><span>Couples</span><svg><use href="#khatam"/></svg><span>Visiteurs</span><svg><use href="#khatam"/></svg><span>Boutiques</span><svg><use href="#khatam"/></svg><span lang="ar">الدار البيضاء</span><svg><use href="#khatam"/></svg>
   </div>
 </div>
 
-<!-- ============ PORTFOLIO ============ -->
-<section class="work" id="travail">
-  <div class="sec-head">
-    <p class="sec-num mono">01 — Planche contact</p>
-    <h2 class="sec-title">Des photos qui <em>tiennent</em> la nuit.</h2>
-    <p class="sec-lead">Lumière dorée des projecteurs la nuit, zellige et ciel bleu le jour&nbsp;: chaque séance est pensée avec le lieu. Les images cerclées sont les coups de cœur. Touchez une photo pour l’agrandir.</p>
+<!-- ============ LE FIL (portfolio) ============ -->
+<section class="fil" id="fil">
+  <div class="head">
+    <p class="num mono">01</p>
+    <h2 class="h2">Les tirages <span class="hand">sèchent</span> sur le fil.</h2>
+    <p class="lead">De vraies séances de Hatim à l’esplanade, de jour et de nuit. Glissez le fil, touchez une photo pour l’ouvrir. Les cœurs rouges, ce sont ses préférées.</p>
   </div>
 
-  <div class="filters" role="tablist" aria-label="Filtrer le portfolio">
-    <button class="chip is-on" data-f="all" role="tab" aria-selected="true">Tout</button>
-    <button class="chip" data-f="nuit" role="tab" aria-selected="false">De nuit</button>
-    <button class="chip" data-f="jour" role="tab" aria-selected="false">De jour</button>
-    <button class="chip" data-f="duo" role="tab" aria-selected="false">Duo &amp; couple</button>
+  <div class="tabs" role="tablist" aria-label="Filtrer les photos">
+    <button class="tab is-on" data-f="all" role="tab" aria-selected="true">Tout</button>
+    <button class="tab" data-f="jour" role="tab" aria-selected="false">☀ Nhar</button>
+    <button class="tab" data-f="nuit" role="tab" aria-selected="false">☾ Lil</button>
+    <button class="tab" data-f="duo" role="tab" aria-selected="false">Duo &amp; couple</button>
   </div>
 
-  <div class="sheet" id="sheet"><!-- rempli par js/main.js --></div>
-
-  <p class="work__more">
-    <a class="link-arrow" href="https://www.instagram.com/photographe_casablanca_24/" target="_blank" rel="noopener">Toutes les séances sur Instagram <span aria-hidden="true">↗</span></a>
-  </p>
+  <div class="line" id="line">
+    <div class="line__wire" aria-hidden="true"></div>
+    <div class="line__track" id="lineTrack"></div>
+  </div>
+  <div class="line__ctrl">
+    <button class="round" id="linePrev" aria-label="Photos précédentes">←</button>
+    <div class="line__bar"><span id="lineBar"></span></div>
+    <button class="round" id="lineNext" aria-label="Photos suivantes">→</button>
+  </div>
+  <p class="fil__more"><a class="ulink" href="https://www.instagram.com/photographe_casablanca_24/" target="_blank" rel="noopener">Plus de 40 séances sur @photographe_casablanca_24 ↗</a></p>
 </section>
 
-
-<!-- ============ À PROPOS ============ -->
-<section class="about" id="hatim">
-  <figure class="about__img">
-    <img src="img/hatim.jpg" alt="Hatim sur l’esplanade de Hassan II, son appareil photo posé à ses pieds" width="1000" height="1333" loading="lazy">
-    <figcaption class="mono">Derrière l’objectif</figcaption>
-  </figure>
-  <div class="about__body">
-    <p class="sec-num mono">02 — Le photographe</p>
-    <h2 class="sec-title">Hatim connaît <em>chaque angle</em> de l’esplanade.</h2>
-    <p class="sec-lead">Il shoote à Hassan II presque tous les jours&nbsp;: il sait où se placer à 10&nbsp;h quand le zellige brille, et à quelle minute les projecteurs transforment la façade en or. Vous n’avez qu’à venir, il s’occupe du reste&nbsp;: pose, cadrage, lumière.</p>
-    <ul class="about__list">
-      <li><span class="mono">Ce qu’il photographie</span>Portraits, amis, couples, familles, visiteurs, boutiques et barbershops</li>
-      <li><span class="mono">Où</span>Mosquée Hassan II et alentours, ou chez vous pour les marques</li>
-      <li><span class="mono">Langues</span>Darija, français, anglais <span class="tag">à confirmer</span></li>
-    </ul>
+<!-- ============ HATIM ============ -->
+<section class="me" id="hatim">
+  <div class="me__photo">
+    <figure class="pola pola--big">
+      <img src="img/hatim.jpg" alt="Hatim sur l’esplanade, son appareil photo et son téléobjectif posés à ses pieds" width="1000" height="1333" loading="lazy">
+      <figcaption class="hand">moi &amp; mon 70-200, au travail</figcaption>
+    </figure>
+    <span class="me__ar" lang="ar" aria-hidden="true">مصوّر</span>
   </div>
-</section>
-
-<!-- ============ FORMULES ============ -->
-<section class="offers" id="formules">
-  <div class="sec-head">
-    <p class="sec-num mono">03 — Formules</p>
-    <h2 class="sec-title">Choisissez votre <em>séance</em>.</h2>
-    <p class="sec-lead">Les tarifs ci-dessous sont des <mark>exemples à valider</mark> avec Hatim. Le prix final dépend de la durée, du lieu et du nombre de personnes.</p>
-  </div>
-
-  <div class="tickets">
-    <article class="ticket">
-      <header><span class="mono">N° 01</span><span class="mono">≈ 30 min</span></header>
-      <h3>Solo</h3>
-      <p>Un portrait qui vous ressemble, pour Instagram, un CV ou juste pour vous.</p>
-      <ul>
-        <li>1 lieu (Hassan II ou au choix)</li>
-        <li>15 photos retouchées</li>
-        <li>Conseils de pose inclus</li>
-      </ul>
-      <footer><span class="price">350<small> DH</small></span><span class="tag mono">prix exemple</span></footer>
-    </article>
-
-    <article class="ticket ticket--hot">
-      <header><span class="mono">N° 02</span><span class="mono">≈ 45 min</span></header>
-      <p class="ticket__flag mono">Le plus demandé</p>
-      <h3>Duo &amp; couple</h3>
-      <p>Entre amis, en couple ou en famille. Des images complices, de jour ou de nuit.</p>
-      <ul>
-        <li>1 à 2 lieux</li>
-        <li>25 photos retouchées</li>
-        <li>Golden hour ou nuit au choix</li>
-      </ul>
-      <footer><span class="price">550<small> DH</small></span><span class="tag mono">prix exemple</span></footer>
-    </article>
-
-    <article class="ticket">
-      <header><span class="mono">N° 03</span><span class="mono">≈ 1 h 30</span></header>
-      <h3>Marque &amp; boutique</h3>
-      <p>Lookbook, barbershop, collection de vêtements&nbsp;: des visuels prêts à poster.</p>
-      <ul>
-        <li>Sur place ou en extérieur</li>
-        <li>40 photos + 5 formats story</li>
-        <li>Usage commercial</li>
-      </ul>
-      <footer><span class="price">dès 1 200<small> DH</small></span><span class="tag mono">prix exemple</span></footer>
-    </article>
-
-    <article class="ticket">
-      <header><span class="mono">N° 04</span><span class="mono">≈ 40 min</span></header>
-      <h3>Visiteurs</h3>
-      <p>De passage à Casablanca&nbsp;? Repartez avec de vraies photos devant Hassan II.</p>
-      <ul>
-        <li>FR · EN · Darija</li>
-        <li>20 photos retouchées</li>
-        <li>Envoi rapide par WhatsApp</li>
-      </ul>
-      <footer><span class="price">400<small> DH</small></span><span class="tag mono">prix exemple</span></footer>
-    </article>
-  </div>
-</section>
-
-<!-- ============ GOLDEN HOUR ============ -->
-<section class="light" id="lumiere">
-  <div class="light__img">
-    <img src="img/nuit-minaret.jpg" alt="Portrait de nuit, accroupi devant le minaret illuminé" width="1000" height="1333" loading="lazy">
-  </div>
-  <div class="light__body">
-    <p class="sec-num mono">04 — La bonne lumière</p>
-    <h2 class="sec-title">Quand <em>réserver</em>&nbsp;?</h2>
-    <p class="sec-lead">Les plus belles images se font à la golden hour, juste avant le coucher du soleil, puis à l’heure bleue quand les projecteurs de la mosquée s’allument. Voici les horaires calculés pour Casablanca cette semaine.</p>
-    <div class="almanac" role="table" aria-label="Horaires golden hour à Casablanca">
-      <div class="almanac__row almanac__row--head mono" role="row">
-        <span role="columnheader">Jour</span><span role="columnheader">Golden hour</span><span role="columnheader">Coucher</span><span role="columnheader">Heure bleue</span>
-      </div>
-      <div id="almanac"></div>
+  <div class="me__body">
+    <p class="num mono">02</p>
+    <h2 class="h2">Salam, moi c’est <span class="hand">Hatim.</span></h2>
+    <p class="lead">Je suis le photographe que vous croisez sur l’esplanade, le boîtier à la main. Je connais chaque recoin de Hassan II&nbsp;: la rosace de zellige qui brille le matin, les arches où la lumière est douce, la rambarde d’où le minaret entre en entier dans la photo, et le moment exact où les projecteurs s’allument.</p>
+    <div class="facts">
+      <div class="fact"><b>11,5k</b><span>personnes suivent mes photos sur Instagram</span></div>
+      <div class="fact"><b>70-200</b><span>mon objectif fétiche&nbsp;: fond flou, minaret géant</span></div>
+      <div class="fact"><b>☀ + ☾</b><span>je shoote en plein jour comme en pleine nuit</span></div>
     </div>
-    <p class="fine mono">Calcul astronomique approximatif (± 2 min).</p>
+    <p class="sign hand">— Hatim, 07 75 93 68 55</p>
+  </div>
+</section>
+
+<!-- ============ SÉANCES ============ -->
+<section class="tirages" id="tirages">
+  <div class="head">
+    <p class="num mono">03</p>
+    <h2 class="h2">Choisissez votre <span class="hand">pochette.</span></h2>
+    <p class="lead">Chaque séance repart dans sa pochette de tirages. <mark>Les prix sont des exemples</mark> à confirmer avec Hatim sur WhatsApp.</p>
+  </div>
+  <div class="packs">
+    <article class="pack pack--sky">
+      <div class="pack__flap"><span class="mono">Séance 01</span><span class="mono">≈ 30 min</span></div>
+      <h3>Solo</h3>
+      <p>Votre portrait devant le minaret, pour Instagram, un CV ou juste pour vous.</p>
+      <ul><li>1 spot de l’esplanade</li><li>15 photos retouchées</li><li>Je vous guide pour poser</li></ul>
+      <div class="pack__price"><b>350 DH</b><span class="ex mono">exemple</span></div>
+    </article>
+    <article class="pack pack--green">
+      <div class="pack__flap"><span class="mono">Séance 02</span><span class="mono">≈ 45 min</span></div>
+      <span class="pack__sticker hand">la + demandée</span>
+      <h3>Duo &amp; couple</h3>
+      <p>Entre amis, en couple, en famille. Des images complices, au soleil ou sous les projecteurs.</p>
+      <ul><li>2 spots au choix</li><li>25 photos retouchées</li><li>Jour, golden hour ou nuit</li></ul>
+      <div class="pack__price"><b>550 DH</b><span class="ex mono">exemple</span></div>
+    </article>
+    <article class="pack pack--red">
+      <div class="pack__flap"><span class="mono">Séance 03</span><span class="mono">≈ 40 min</span></div>
+      <h3>Visiteurs</h3>
+      <p>De passage à Casa&nbsp;? Repartez avec LA photo devant Hassan II, pas un selfie flou.</p>
+      <ul><li>Darija · français · anglais</li><li>20 photos retouchées</li><li>Envoi rapide sur WhatsApp</li></ul>
+      <div class="pack__price"><b>400 DH</b><span class="ex mono">exemple</span></div>
+    </article>
+    <article class="pack pack--ink">
+      <div class="pack__flap"><span class="mono">Séance 04</span><span class="mono">≈ 1 h 30</span></div>
+      <h3>Boutique &amp; marque</h3>
+      <p>Barbershop, vêtements, lookbook&nbsp;: des visuels prêts pour votre page.</p>
+      <ul><li>Chez vous ou en extérieur</li><li>40 photos + formats story</li><li>Usage commercial</li></ul>
+      <div class="pack__price"><b>dès 1 200 DH</b><span class="ex mono">exemple</span></div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ LES HEURES ============ -->
+<section class="heures" id="heures">
+  <div class="heures__intro">
+    <p class="num mono">04</p>
+    <h2 class="h2">Le bon <span class="hand">moment</span> pour venir.</h2>
+    <p class="lead">Hatim vous conseillera le créneau, mais voici ses trois lumières préférées, avec les horaires calculés pour Casablanca cette semaine.</p>
+    <div class="moods">
+      <div class="mood mood--day"><span class="mood__i">☀</span><b>Plein jour</b><span>Ciel bleu, zellige éclatant, toit vert. Idéal en famille.</span></div>
+      <div class="mood mood--gold"><span class="mood__i">◐</span><b>Golden hour</b><span>La pierre devient chaude, les visages sont doux.</span></div>
+      <div class="mood mood--night"><span class="mood__i">☾</span><b>Nuit</b><span>La façade s’allume en or. Le style signature de Hatim.</span></div>
+    </div>
+  </div>
+  <div class="board" role="table" aria-label="Horaires de lumière à Casablanca">
+    <div class="board__head mono" role="row"><span role="columnheader">Jour</span><span role="columnheader">Golden hour</span><span role="columnheader">Coucher</span><span role="columnheader">Heure bleue</span></div>
+    <div id="almanac"></div>
+    <p class="board__note mono">Calcul astronomique pour Casablanca (± 2 min).</p>
   </div>
 </section>
 
 <!-- ============ DÉROULÉ ============ -->
-<section class="steps" id="deroule">
-  <div class="sec-head">
-    <p class="sec-num mono">05 — Déroulé</p>
-    <h2 class="sec-title">Simple, du message <em>aux photos</em>.</h2>
+<section class="steps">
+  <div class="head">
+    <p class="num mono">05</p>
+    <h2 class="h2">Comment ça <span class="hand">se passe.</span></h2>
   </div>
   <ol class="steps__list">
-    <li>
-      <span class="steps__n">1</span>
-      <h3>Vous écrivez</h3>
-      <p>Un message WhatsApp avec la date, le nombre de personnes et l’ambiance voulue.</p>
-    </li>
-    <li>
-      <span class="steps__n">2</span>
-      <h3>On choisit l’heure</h3>
-      <p>Golden hour, heure bleue ou nuit&nbsp;: Hatim propose le meilleur créneau et le lieu.</p>
-    </li>
-    <li>
-      <span class="steps__n">3</span>
-      <h3>Le shooting</h3>
-      <p>Pas besoin de savoir poser&nbsp;: vous êtes guidé du début à la fin, sans stress.</p>
-    </li>
-    <li>
-      <span class="steps__n">4</span>
-      <h3>Vos photos</h3>
-      <p>Sélection retouchée envoyée en haute définition, prête pour Instagram. <span class="tag mono">délai à confirmer</span></p>
-    </li>
+    <li><span class="steps__n">1</span><h3>Vous écrivez</h3><p>Un message WhatsApp&nbsp;: date, nombre de personnes, jour ou nuit.</p></li>
+    <li><span class="steps__n">2</span><h3>On se retrouve</h3><p>Sur l’esplanade, au spot et à l’heure que Hatim vous propose.</p></li>
+    <li><span class="steps__n">3</span><h3>Vous posez, sans stress</h3><p>Il vous guide&nbsp;: où regarder, quoi faire des mains, comment marcher.</p></li>
+    <li><span class="steps__n">4</span><h3>Vos photos arrivent</h3><p>Retouchées, en HD, prêtes pour Instagram. <span class="ex mono">délai à confirmer</span></p></li>
   </ol>
 </section>
 
 <!-- ============ AVIS ============ -->
-<section class="quotes" aria-labelledby="avis-t">
-  <div class="sec-head">
-    <p class="sec-num mono">06 — Avis</p>
-    <h2 class="sec-title" id="avis-t">Ils sont <em>repartis</em> contents.</h2>
-    <p class="sec-lead"><mark>Avis d’exemple</mark> — à remplacer par de vrais témoignages de clients.</p>
+<section class="notes" aria-labelledby="notes-t">
+  <div class="head">
+    <p class="num mono">06</p>
+    <h2 class="h2" id="notes-t">Petits mots <span class="hand">reçus.</span></h2>
+    <p class="lead"><mark>Avis d’exemple</mark>, à remplacer par de vrais messages de clients.</p>
   </div>
-  <div class="quotes__row">
-    <blockquote class="q">
-      <p>“Je ne savais pas poser du tout, il m’a guidé à chaque photo. Le rendu de nuit devant la mosquée est incroyable.”</p>
-      <footer class="mono">Client · séance solo <span class="tag">exemple</span></footer>
-    </blockquote>
-    <blockquote class="q">
-      <p>“Photos pour notre barbershop livrées vite, on les utilise partout sur notre page.”</p>
-      <footer class="mono">Commerçant · Casablanca <span class="tag">exemple</span></footer>
-    </blockquote>
-    <blockquote class="q">
-      <p>“Shooting avec mon frère au coucher du soleil. Ambiance simple, très pro.”</p>
-      <footer class="mono">Duo · Hassan II <span class="tag">exemple</span></footer>
-    </blockquote>
+  <div class="notes__row">
+    <blockquote class="note note--1"><p class="hand">“Je savais pas poser du tout, il m’a guidé à chaque photo. La nuit devant la mosquée c’est fou.”</p><footer class="mono">séance solo · exemple</footer></blockquote>
+    <blockquote class="note note--2"><p class="hand">“Photos pour notre barbershop livrées vite, on les met partout sur la page.”</p><footer class="mono">boutique · exemple</footer></blockquote>
+    <blockquote class="note note--3"><p class="hand">“Shooting avec mon frère au coucher du soleil, ambiance simple et très pro.”</p><footer class="mono">duo · exemple</footer></blockquote>
   </div>
 </section>
 
-<!-- ============ RÉSERVER ============ -->
-<section class="book" id="reserver">
-  <div class="book__intro">
-    <p class="sec-num mono">07 — Réserver</p>
-    <h2 class="sec-title">On se voit <em>à Hassan II</em>&nbsp;?</h2>
-    <p class="sec-lead">Remplissez ces quelques lignes, votre message WhatsApp est prêt à envoyer. Vous pouvez aussi appeler directement.</p>
-    <ul class="contact">
-      <li><span class="mono">Téléphone</span><a href="tel:+212775936855">07 75 93 68 55</a></li>
-      <li><span class="mono">WhatsApp</span><a href="https://wa.me/212775936855" target="_blank" rel="noopener">Écrire à Hatim ↗</a></li>
-      <li><span class="mono">Instagram</span><a href="https://www.instagram.com/photographe_casablanca_24/" target="_blank" rel="noopener">@photographe_casablanca_24 ↗</a></li>
-      <li><span class="mono">Zone</span><span>Casablanca · Mosquée Hassan II &amp; alentours</span></li>
-    </ul>
+<!-- ============ RÉSERVER : la carte à remplir ============ -->
+<section class="book" id="carte">
+  <div class="head">
+    <p class="num mono">07</p>
+    <h2 class="h2">Écrivez-lui une <span class="hand">carte.</span></h2>
+    <p class="lead">Remplissez la carte, elle part en message WhatsApp chez Hatim. Rien n’est enregistré sur ce site.</p>
   </div>
 
-  <form class="form" id="bookForm" novalidate>
-    <div class="field">
-      <label for="f-name">Votre prénom</label>
-      <input id="f-name" name="name" autocomplete="given-name" placeholder="Ex. Yassine" required>
+  <form class="card" id="bookForm" novalidate>
+    <div class="card__msg">
+      <p class="card__greet hand">Salam Hatim,</p>
+      <label class="wline">je m’appelle <input id="f-name" name="name" autocomplete="given-name" placeholder="votre prénom" required></label>
+      <fieldset class="wline wline--choice">
+        <legend>et je voudrais une séance</legend>
+        <div class="seg">
+          <label><input type="radio" name="type" value="Solo" checked><span>solo</span></label>
+          <label><input type="radio" name="type" value="Duo / couple"><span>duo / couple</span></label>
+          <label><input type="radio" name="type" value="Visiteur"><span>visiteur</span></label>
+          <label><input type="radio" name="type" value="Boutique / marque"><span>boutique</span></label>
+        </div>
+      </fieldset>
+      <label class="wline">le <input id="f-date" name="date" type="date"></label>
+      <fieldset class="wline wline--choice">
+        <legend>plutôt</legend>
+        <div class="seg seg--3">
+          <label><input type="radio" name="moment" value="de jour"><span>☀ de jour</span></label>
+          <label><input type="radio" name="moment" value="à la golden hour" checked><span>◐ golden hour</span></label>
+          <label><input type="radio" name="moment" value="de nuit"><span>☾ de nuit</span></label>
+        </div>
+      </fieldset>
+      <label class="wline wline--area">mon idée&nbsp;: <textarea id="f-msg" name="msg" rows="2" placeholder="tenue, ambiance, nombre de personnes… (facultatif)"></textarea></label>
     </div>
-    <fieldset class="field">
-      <legend>Type de séance</legend>
-      <div class="seg" id="seg">
-        <label><input type="radio" name="type" value="Solo" checked><span>Solo</span></label>
-        <label><input type="radio" name="type" value="Duo / couple"><span>Duo / couple</span></label>
-        <label><input type="radio" name="type" value="Marque / boutique"><span>Marque</span></label>
-        <label><input type="radio" name="type" value="Visiteur"><span>Visiteur</span></label>
-      </div>
-    </fieldset>
-    <div class="field-row">
-      <div class="field">
-        <label for="f-date">Date souhaitée</label>
-        <input id="f-date" name="date" type="date">
-      </div>
-      <div class="field">
-        <label for="f-moment">Moment</label>
-        <select id="f-moment" name="moment">
-          <option>Golden hour</option>
-          <option>Heure bleue / nuit</option>
-          <option>Journée</option>
-          <option>À conseiller</option>
-        </select>
-      </div>
+    <div class="card__side">
+      <div class="stamp stamp--small" aria-hidden="true"><svg class="stamp__art"><use href="#minaret"/></svg><span class="stamp__val">24</span></div>
+      <ul class="address address--to">
+        <li><span class="mono">À</span><span class="hand">Hatim, photographe</span></li>
+        <li><span class="mono">Tél</span><a class="hand" href="tel:+212775936855">07 75 93 68 55</a></li>
+        <li><span class="mono">Insta</span><a class="hand" href="https://www.instagram.com/photographe_casablanca_24/" target="_blank" rel="noopener">@photographe_casablanca_24</a></li>
+        <li><span class="mono">Lieu</span><span class="hand">Esplanade Hassan II</span></li>
+      </ul>
+      <button class="btn btn--blue btn--block" type="submit">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></svg>
+        Poster la carte sur WhatsApp
+      </button>
     </div>
-    <div class="field">
-      <label for="f-msg">Un mot sur votre idée <small>(facultatif)</small></label>
-      <textarea id="f-msg" name="msg" rows="3" placeholder="Tenue, ambiance, nombre de personnes…"></textarea>
-    </div>
-    <button class="btn btn--sun btn--block" type="submit">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></svg>
-      Envoyer sur WhatsApp
-    </button>
-    <p class="fine mono">Aucune donnée n’est enregistrée : le message s’ouvre simplement dans WhatsApp.</p>
   </form>
 </section>
 
 </main>
 
-<!-- ============ FOOTER ============ -->
 <footer class="foot">
-  <p class="foot__word" aria-hidden="true">Hatim</p>
-  <div class="foot__row">
-    <p>© <span id="year">2026</span> Hatim Photographe · Casablanca</p>
-    <p class="mono">Maquette de démonstration — contenus et tarifs à valider</p>
-    <a href="#top" class="link-arrow">Haut de page ↑</a>
+  <div class="foot__in">
+    <p class="foot__big"><span class="hand">à bientôt</span> sur l’esplanade.</p>
+    <div class="foot__row">
+      <p>© <span id="year">2026</span> Hatim · photographe · Casablanca</p>
+      <p class="mono">Maquette de démonstration · prix &amp; avis à valider</p>
+      <a href="#top" class="ulink">Haut de page ↑</a>
+    </div>
   </div>
+  <div class="airmail" aria-hidden="true"></div>
 </footer>
 
-<!-- Barre mobile -->
 <div class="mbar" id="mbar">
   <a href="tel:+212775936855" class="mbar__call" aria-label="Appeler Hatim">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></svg>
   </a>
-  <a href="#reserver" class="mbar__book">Réserver une séance</a>
+  <a href="#carte" class="mbar__book">Réserver avec Hatim</a>
 </div>
 
-<!-- Lightbox -->
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo agrandie" hidden>
   <button class="lb__close" id="lbClose" aria-label="Fermer">✕</button>
   <button class="lb__nav lb__prev" id="lbPrev" aria-label="Photo précédente">←</button>
   <figure class="lb__fig">
     <img id="lbImg" alt="">
-    <figcaption class="mono" id="lbCap"></figcaption>
+    <figcaption class="hand" id="lbCap"></figcaption>
   </figure>
   <button class="lb__nav lb__next" id="lbNext" aria-label="Photo suivante">→</button>
 </div>

@@ -3,12 +3,18 @@
 Maquette statique (HTML / CSS / JS, sans dépendances) pour **Hatim, photographe à Casablanca**
 ([@photographe_casablanca_24](https://www.instagram.com/photographe_casablanca_24/)).
 
+## Concept : « la carte postale de Hassan II »
+Le site reprend l’univers du photographe de l’esplanade : carte postale, timbre au minaret,
+cachet de la poste, tirages polaroid, bande de zellige et couleurs de la mosquée
+(pierre, bleu cobalt, toit vert).
+
 ## Contenu
-- Hero « viseur » avec heure de Casablanca et prochaine golden hour (calcul en direct)
-- Portfolio façon planche contact (filtres jour / nuit / duo, lightbox clavier + swipe)
-- Présentation du photographe, formules, horaires golden hour de la semaine, déroulé, avis
-- Formulaire de réservation qui prépare un message WhatsApp (aucune donnée stockée)
-- Favicon, icônes, manifest et image de partage `og.jpg` (1200×630)
+- Hero carte postale (cachet daté du jour) + pile de polaroids
+- Portfolio « le fil » : tirages accrochés sur un fil, filtres Nhar / Lil / Duo, lightbox (clavier + swipe)
+- « Salam, moi c’est Hatim » : présentation personnelle, son 70-200, jour + nuit
+- Séances en pochettes de tirages (prix d’exemple), horaires de lumière calculés pour Casablanca
+- Formulaire en forme de carte à écrire, envoyé en message WhatsApp (aucune donnée stockée)
+- Favicon timbre, icônes, manifest, image de partage `og.jpg` (1200×630)
 
 ## À valider avant mise en ligne
 - **Tarifs** et **avis** : ce sont des exemples (marqués « exemple » sur le site)
